@@ -1,4 +1,4 @@
-# Hi, I'm Sobia Maqbool 👋
+# Hi, I'm Sobia Maqbool 
 
 ### AI/ML Engineer | MPhil Artificial Intelligence
 
