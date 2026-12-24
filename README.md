@@ -1,39 +1,54 @@
-# Sobia Maqbool — Portfolio Website
+# Hi, I'm Sobia Maqbool 👋
 
-Static personal portfolio for AI/ML engineer and MPhil Artificial Intelligence researcher Sobia Maqbool.
+### AI/ML Engineer | MPhil Artificial Intelligence
 
-## Included
+I am passionate about developing practical, research-driven
+solutions using artificial intelligence, machine learning,
+computer vision, and software development.
 
-- Responsive single-page portfolio
-- Dark/light theme
-- Six public GitHub projects
-- Separate proprietary PPE detection case study
-- Education, professional experience and technical skills
-- GitHub, LinkedIn and email links
-- Live link to the 2048 research game
-- No framework or build step required
+## About Me
 
-## Local preview
+- MPhil in Artificial Intelligence — PUCIT
+- BS in Computer Science — LCWU
+- Experience in AI/ML and software development
+- Interested in computer vision, deep learning, multimodal AI,
+  and applied research
 
-From this directory, run:
+## Technical Skills
 
-```bash
-python3 -m http.server 8000
-```
+**AI & Machine Learning**
 
-Then open `http://localhost:8000`.
+Python · PyTorch · TensorFlow · Scikit-learn · OpenCV
 
-## Deploy with GitHub Pages
+**Software Development**
 
-Recommended setup:
+JavaScript · React Native · Expo · Flask · HTML · CSS
 
-1. Create a public repository named `sobiamaqbool.github.io`.
-2. Upload `index.html`, `styles.css`, `script.js` and the `assets` folder to the repository root.
-3. Open **Settings → Pages**.
-4. Choose **Deploy from a branch**.
-5. Select `main` and `/ (root)`.
-6. The portfolio will be available at `https://sobiamaqbool.github.io/`.
+**Tools & Technologies**
 
-## Before publishing
+Git · GitHub · Firebase · Jupyter Notebook · Google Colab
 
-Review the wording of the experience section and confirm that every company/project detail is permitted for public disclosure. The proprietary PPE project intentionally contains no source code, internal server details, private data or company-owned assets.
+## Featured Projects
+
+| Project | Domain |
+|---|---|
+| 2048 Behavioral Data Collection | MPhil Research |
+| Image Captioning | Multimodal AI |
+| Ocular Disease Classification | Medical AI |
+| Face Recognition | Computer Vision |
+| Academic Document Formatter | Automation |
+| Student Career Office | Mobile Development |
+
+## Professional Work
+
+Worked on a PPE detection system using computer vision
+for workplace safety applications. The source code remains
+proprietary to the company.
+
+## Connect with Me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge)](https://sobiamaqbool.github.io/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sobia-maqbool-b655b423b/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github)](https://github.com/sobiamaqbool)
